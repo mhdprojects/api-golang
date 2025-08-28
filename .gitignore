@@ -1,0 +1,28 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*_test
+
+# Go module cache
+.go/
+go.mod
+go.sum
+
+# IDE/Editor specific files (examples)
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+
+# Logs and temporary files
+*.log
+tmp/
+
+.env
+/.vscode
+/.idea
